@@ -1,0 +1,24 @@
+# Mini Pokédex
+
+## Funcionalidades
+- Buscar Pokémon por nombre
+- Mostrar nombre, imagen, tipo, peso y altura
+- Manejo de errores
+- Indicador de carga
+
+## Tecnologías
+- HTML
+- CSS
+- JavaScript (fetch API)
+
+## Endpoint utilizado
+https://pokeapi.co/api/v2/pokemon/{name}
+
+## Decisiones
+- Uso de async/await para mejor legibilidad
+- Validación del input vacío
+- Manejo de errores con try/catch
+
+## Dificultades
+- Entender la estructura del JSON
+- Acceder a propiedades anidadas como types y sprites
